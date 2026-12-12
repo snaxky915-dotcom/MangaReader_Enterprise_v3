@@ -24,7 +24,7 @@
 ### 🪟 Windows (Windows 10 / 11 — 64 bits)
 1. Descarga el instalador oficial más reciente desde la sección [**Releases**](https://github.com/snaxky915-dotcom/MangaReader_Enterprise_v3/releases/latest).
 2. Revisa y acepta el **Acuerdo de Licencia (EULA)** durante la instalación y al abrir la aplicación por primera vez.
-3. Solicita tu **Prueba Gratis de 7 Días** o activa tu plan con el código único de tu equipo.
+3. Solicita tu **Prueba Gratis de 3 Días** (todo habilitado) o activa tu plan con el código único de tu equipo. Tu plan queda unido a esa PC.
 
 ### 🐧 Linux
 Consulta el instalador disponible en [**Releases**](https://github.com/snaxky915-dotcom/MangaReader_Enterprise_v3/releases/latest) o utiliza el script [`instalar-linux.sh`](./instalar-linux.sh).
@@ -35,5 +35,5 @@ Consulta el instalador disponible en [**Releases**](https://github.com/snaxky915
 
 - **Software Cliente Local:** MangaReader+ es una herramienta de software de escritorio. **No alojamos, subimos, almacenamos ni distribuimos** archivos protegidos por derechos de autor de terceros en servidores propios.
 - **Responsabilidad del Usuario:** El usuario es el único responsable de las fuentes externas, enlaces o archivos locales que decida abrir y del cumplimiento de las leyes de derechos de autor vigentes en su país.
-- **Aceptación Obligatoria:** El uso de la aplicación requiere la lectura y aceptación explícita de los [Términos y Condiciones (EULA v2026.1.0)](./TERMS.md) y la [Política de Privacidad](./PRIVACY.md).
+- **Aceptación Obligatoria:** El uso de la aplicación requiere la lectura y aceptación explícita de los [Términos y Condiciones (EULA v2026.2.0)](./TERMS.md) y la [Política de Privacidad](./PRIVACY.md).
 - **Retiro de Contenido / DMCA:** Si eres titular de derechos de autor y deseas reportar un enlace, metadato o publicación de usuario, consulta nuestra [Política DMCA](./DMCA.md) y escribe a **`dmca@mangareader.plus`** (atención prioritaria en 24–72 h hábiles).

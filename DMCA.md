@@ -1,7 +1,7 @@
 # Aviso Legal, Derechos de Autor y Política DMCA — MangaReader+
 
-**Versión:** `2026.1.0`  
-**Última actualización:** 22 de noviembre de 2026  
+**Versión:** `2026.2.0`  
+**Vigente desde:** 12 de diciembre de 2026  
 **Canal oficial DMCA / Propiedad Intelectual:** `dmca@mangareader.plus` *(reemplazar por tu correo oficial antes de publicar)*
 
 ---
@@ -45,3 +45,20 @@ De conformidad con las buenas prácticas de cumplimiento de propiedad intelectua
 ## 4. Contra-Notificación de Buena Fe
 
 Si un usuario considera que su publicación original en **Librería+** o perfil fue retirada por error o identificación equivocada, puede enviar una contra-notificación documentada al mismo correo indicando el elemento retirado, la prueba de autoría o licencia y sus datos de contacto.
+
+En la contra-notificación, el usuario declara de buena fe que el material se retiró por error y acepta que su información de contacto se comparta con quien presentó el aviso original. Si en un plazo razonable el reclamante no acredita haber iniciado acciones legales, podremos restaurar la publicación.
+
+---
+
+## 5. Avisos Falsos o Abusivos
+
+Presentar a sabiendas un aviso o una contra-notificación falsa puede generar responsabilidad legal para quien lo hace. Podemos rechazar avisos incompletos, ilegibles o claramente abusivos, y pedir información adicional antes de actuar.
+
+---
+
+## 6. Alcance de Nuestras Acciones
+
+- Como software cliente, MangaReader+ no puede retirar archivos alojados por terceros en sus propios servidores. Para eso, el titular debe dirigirse al sitio que los aloja. Lo que sí podemos hacer es retirar publicaciones de usuarios en nuestras funciones sociales y deshabilitar referencias o fuentes dentro de la Aplicación.
+- No estamos obligados a supervisar de forma general el contenido de fuentes externas, pero actuamos con rapidez ante avisos válidos.
+- Esta política se aplica junto con los [Términos y Condiciones](./TERMS.md), que obligan a cada usuario a respetar los derechos de autor y prohíben usar la Aplicación para eludir medidas de protección (DRM) o redistribuir contenido ajeno.
+

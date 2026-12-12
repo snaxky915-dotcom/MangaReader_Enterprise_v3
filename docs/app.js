@@ -1,6 +1,6 @@
 // MangaReader+ Landing Page — Interactive Preview & Activation Modal with Legal Consent
 (() => {
-  const LEGAL_VERSION = '2026.1.0';
+  const LEGAL_VERSION = '2026.2.0';
 
   const PREVIEW_STATES = {
     manga: {
@@ -30,13 +30,13 @@
     music: {
       eyebrow: 'MUSIC+ INTEGRADO · VISUALIZADOR ANIMADO · LETRAS',
       headline: 'Tu reproductor web de música integrado con visualizador y reproductor flotante',
-      meta: 'Incluido en VIP Plus ($10), VIP Permanente ($50) y en tu Prueba Gratis de 7 días para escuchar mientras lees o trabajas.',
+      meta: 'Incluido en VIP Plus ($10), VIP Permanente ($50) y en tu Prueba Gratis de 3 días para escuchar mientras lees o trabajas.',
       accent: 'rgba(16, 185, 129, 0.45)',
     },
     personalizacion: {
-      eyebrow: 'PERSONALIZACIÓN TOTAL · TEMAS 2-COLORES · FONDOS 4K',
+      eyebrow: 'PERSONALIZACIÓN TOTAL · 6 ESTILOS · FONDOS 4K',
       headline: 'Haz que la app y tu perfil se vean exactamente a tu estilo',
-      meta: 'Combina degradados de 2 colores para toda la app, usa avatares y banners animados, marcos exclusivos y fondos en movimiento 4K.',
+      meta: 'Elige entre 6 estilos visuales, combina degradados de 2 colores para toda la app, usa avatares y banners animados, marcos exclusivos y fondos en movimiento 4K.',
       accent: 'rgba(168, 85, 247, 0.5)',
     },
     comunidad: {
@@ -105,7 +105,7 @@
   const legalAcceptCheck = document.getElementById('legalAcceptCheck');
   const copyRequestBtn = document.getElementById('copyRequestBtn');
   const copyFeedback = document.getElementById('copyFeedback');
-  let activePlanLabel = 'Prueba Gratis 7 Días ($0)';
+  let activePlanLabel = 'Prueba Gratis 3 Días ($0)';
 
   function syncCopyButtonState() {
     if (!copyRequestBtn || !legalAcceptCheck) return;
@@ -113,7 +113,7 @@
   }
 
   function openModal(planLabel) {
-    activePlanLabel = planLabel || 'Prueba Gratis 7 Días ($0)';
+    activePlanLabel = planLabel || 'Prueba Gratis 3 Días ($0)';
     if (selectedPlanName) selectedPlanName.textContent = activePlanLabel;
     if (copyFeedback) copyFeedback.textContent = '';
     if (legalAcceptCheck) legalAcceptCheck.checked = false;
