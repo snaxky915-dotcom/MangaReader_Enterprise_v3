@@ -1,12 +1,13 @@
 {
-  "updatedAt": 1796481015,
+  "updatedAt": 1797303321,
   "revokedMachineIds": [
     "MG-4702-6A17-3D95",
     "MG-D162-6AA1-6148",
     "MG-69F7-A8EB-D9E8",
     "MG-E33F-0D61-BC8A",
     "MG-048E-534C-16CD",
-    "MG-EAEC-185F-C07C"
+    "MG-EAEC-185F-C07C",
+    "MG-1DE7-6ED0-8128"
   ],
   "revokedNonces": [
     "030b5a795879",
@@ -30,7 +31,8 @@
     "25d28db50859",
     "d373e929b413",
     "8114d2d7e529",
-    "16f90626ba01"
+    "16f90626ba01",
+    "auto-MG-1DE7-6ED0-8128"
   ],
   "revokedTokens": [
     "MG-ACT-eyJtaWQiOiJNRy00NzAyLTZBMTctM0Q5NSIsImZyaWVuZCI6Im1hcmdvdC1rdW4iLCJpc3N1ZWRBdCI6MTc5NDYyMzg2NSwiZXhwaXJlc0F0IjpudWxsLCJ0aWVyIjoiVklQX0xJRkVUSU1FIiwiaXNzdWVyIjoiZWxwYXB1YWRtaW4iLCJub25jZSI6ImU5OGVhZjQ4YzVlYSJ9.9cPu6dM0jzMT7uXCRJPud5CsGr61Fek6V9sPI4kPbxU",
@@ -47,9 +49,17 @@
     "MG-69F7-A8EB-D9E8",
     "MG-E33F-0D61-BC8A",
     "MG-048E-534C-16CD",
-    "MG-EAEC-185F-C07C"
+    "MG-EAEC-185F-C07C",
+    "MG-1DE7-6ED0-8128"
   ],
   "entries": [
+    {
+      "id": "auto-MG-1DE7-6ED0-8128",
+      "machineId": "MG-1DE7-6ED0-8128",
+      "friend": "endy",
+      "revokedAt": 1797303321,
+      "reason": "Licencia eliminada y bloqueada por Propietario"
+    },
     {
       "id": "16f90626ba01",
       "machineId": "MG-EAEC-185F-C07C",
@@ -98,8 +108,8 @@
     "v": 1,
     "kid": "39582c6daca4a295",
     "kind": "crl_sync",
-    "ts": 1797108788598,
-    "nonce": "2b5692cbc38fb6a1",
-    "sig": "poGjZAMHl_pHQ69ISvTnE1F1iAuo-3BwQ3JXBpkD9wGzM22jJwonkLcvy4n_p1f7PKwRd_ZpsAVjkKG2UJOBCg"
+    "ts": 1797303321126,
+    "nonce": "9d6f638a60e2ec58",
+    "sig": "S79BriWHFFKMK8gjBntB3kEfOaviDTtztROnYa-uM_bbf8A8aijKR4B2BgSDH2F5KVyH_UpNgIf3dgh7DnXVAA"
   }
 }
