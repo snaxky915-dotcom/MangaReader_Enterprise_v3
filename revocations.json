@@ -1,135 +1,17 @@
 {
-  "updatedAt": 1797358628,
-  "revokedMachineIds": [
-    "MG-4702-6A17-3D95",
-    "MG-D162-6AA1-6148",
-    "MG-69F7-A8EB-D9E8",
-    "MG-E33F-0D61-BC8A",
-    "MG-048E-534C-16CD",
-    "MG-EAEC-185F-C07C",
-    "MG-1DE7-6ED0-8128",
-    "MG-263F-CF46-1171",
-    "MG-C53C-BBE2-1F83"
-  ],
-  "revokedNonces": [
-    "030b5a795879",
-    "0d235a75124b",
-    "e98eaf48c5ea",
-    "67835eed3d70",
-    "74e650fa342a",
-    "b0f013eda525",
-    "6979d37670bf",
-    "1c9a3df2b3a2",
-    "b93464ae3ab4",
-    "3a6303a1a362",
-    "558dc42c93c2",
-    "31b7adcae040",
-    "ae0964563490",
-    "d3899d8ddfa8",
-    "662546a1471d",
-    "7f3b20fab278",
-    "a55d2e77a2d4",
-    "0c9cb2be8bd5",
-    "25d28db50859",
-    "d373e929b413",
-    "8114d2d7e529",
-    "16f90626ba01",
-    "auto-MG-1DE7-6ED0-8128",
-    "auto-MG-263F-CF46-1171",
-    "auto-MG-C53C-BBE2-1F83"
-  ],
-  "revokedTokens": [
-    "MG-ACT-eyJtaWQiOiJNRy00NzAyLTZBMTctM0Q5NSIsImZyaWVuZCI6Im1hcmdvdC1rdW4iLCJpc3N1ZWRBdCI6MTc5NDYyMzg2NSwiZXhwaXJlc0F0IjpudWxsLCJ0aWVyIjoiVklQX0xJRkVUSU1FIiwiaXNzdWVyIjoiZWxwYXB1YWRtaW4iLCJub25jZSI6ImU5OGVhZjQ4YzVlYSJ9.9cPu6dM0jzMT7uXCRJPud5CsGr61Fek6V9sPI4kPbxU",
-    "MG-ACT-eyJtaWQiOiJNRy1EMTYyLTZBQTEtNjE0OCIsImZyaWVuZCI6IkVsIGxldGUiLCJpc3N1ZWRBdCI6MTc5NDYxMjk2MiwiZXhwaXJlc0F0IjpudWxsLCJ0aWVyIjoiVklQX0xJRkVUSU1FIiwiaXNzdWVyIjoiZWxwYXB1YWRtaW4iLCJub25jZSI6IjY3ODM1ZWVkM2Q3MCJ9.4BF0qa3ocTIalqBPLnfZVHsf4qAQvzdZWuC8tnWZSS0",
-    "MG-ACT-eyJtaWQiOiJNRy02OUY3LUE4RUItRDlFOCIsImZyaWVuZCI6Im1lciIsImlzc3VlZEF0IjoxNzk0MzU0MDgzLCJleHBpcmVzQXQiOm51bGwsInRpZXIiOiJWSVBfTElGRVRJTUUiLCJpc3N1ZXIiOiJlbHBhcHVhZG1pbiIsIm5vbmNlIjoiYjkzNDY0YWUzYWI0In0.lHsgx6w_QYBPUnJ9NKcjfan3qFxqG8PWO2E6Ui5w08E",
-    "MG-ACT-eyJtaWQiOiJNRy1FMzNGLTBENjEtQkM4QSIsImZyaWVuZCI6Im1pIHB1Y2h1bmdpdGEiLCJpc3N1ZWRBdCI6MTc5NDI4Njc3OCwiZXhwaXJlc0F0IjpudWxsLCJ0aWVyIjoiVklQX0xJRkVUSU1FIiwiaXNzdWVyIjoiZWxwYXB1YWRtaW4iLCJub25jZSI6IjNhNjMwM2ExYTM2MiJ9.KCFnI_20c4WeagH5d_9H_8vXrM3YLQY6GxVznVGnqwM",
-    "MG-ACT-eyJ2IjoyLCJhbGciOiJlZDI1NTE5Iiwia2lkIjoiMzk1ODJjNmRhY2E0YTI5NSIsIm1pZCI6Ik1HLTA0OEUtNTM0Qy0xNkNEIiwiZnJpZW5kIjoibWkgcGMgZGUgb2ZpY2luYSIsImlzc3VlZEF0IjoxNzk1NDQwNDI4LCJleHBpcmVzQXQiOm51bGwsInRpZXIiOiJWSVBfTElGRVRJTUUiLCJwbGFuSWQiOiJWSVBfUEVSTUFORU5URSIsInByaWNlVXNkIjo1MCwicm9sZUJhZGdlIjoiVklQIFBFUk1BTkVOVEUiLCJ4cE11bHRpcGxpZXIiOjIsImRlZmF1bHRGcmFtZSI6ImdvbGRfaW1wZXJpYWwiLCJhbGxvd2VkTW9kdWxlcyI6WyJtYW5nYSIsImFuaW1lIiwiY2luZSIsImtkcmFtYSIsImxpYnJlcmlhIiwibXVzaWNhIiwid2FsbHBhcGVycyIsImNvbXVuaWRhZCIsImJpYmxpb3RlY2EiLCJkZXNjYXJnYWRvciIsImFpX3N0dWRpbyIsImFkdWx0byJdLCJhZHVsdEFjY2VzcyI6dHJ1ZSwiYXBwQ3VzdG9taXphdGlvbiI6dHJ1ZSwicHJvZmlsZUN1c3RvbWl6YXRpb24iOiJmdWxsIiwic2VydmVyVGllciI6InZpcCIsIm1heEF1ZGlvQm9vc3QiOjQwMCwiYWxsb3dBdWRpb0VxUHJlc2V0cyI6dHJ1ZSwiYWxsb3dTYWxhVGhlYXRlciI6dHJ1ZSwiZG93bmxvYWRMaW1pdHMiOnsibWFuZ2EiOm51bGwsImFuaW1lIjpudWxsLCJjaW5lIjpudWxsfSwiaXNzdWVyIjoiZWxwYXB1YWRtaW4iLCJub25jZSI6ImQzNzNlOTI5YjQxMyJ9.9GdPSGeB3vw-A_E7IiGx62heWePBBRbn7JP99hb3YPRc_qRvpv8j6f3zDE9LbqmzZyG2YwjLI8RNY4WRulAPDQ",
-    "MG-ACT-eyJtaWQiOiJNRy0wNDhFLTUzNEMtMTZDRCIsImZyaWVuZCI6InBjIGRlIGxhIG9maWNpbmEiLCJpc3N1ZWRBdCI6MTc5NDQyNDAxNCwiZXhwaXJlc0F0IjpudWxsLCJ0aWVyIjoiVklQX0xJRkVUSU1FIiwiaXNzdWVyIjoiZWxwYXB1YWRtaW4iLCJub25jZSI6IjFjOWEzZGYyYjNhMiJ9.ciTEzG6jUICHNgzqPN2PaB2vq0ehzNBFpwRkc7RzCzY",
-    "MG-ACT-eyJ2IjoyLCJhbGciOiJlZDI1NTE5Iiwia2lkIjoiMzk1ODJjNmRhY2E0YTI5NSIsIm1pZCI6Ik1HLUVBRUMtMTg1Ri1DMDdDIiwiZnJpZW5kIjoiUHJvcGlldGFyaW8gKFR1IFBDKSIsImlzc3VlZEF0IjoxNzk1MzU1NzYyLCJleHBpcmVzQXQiOm51bGwsInRpZXIiOiJWSVBfTElGRVRJTUUiLCJwbGFuSWQiOiJWSVBfUEVSTUFORU5URSIsInByaWNlVXNkIjo1MCwicm9sZUJhZGdlIjoiVklQIFBFUk1BTkVOVEUiLCJ4cE11bHRpcGxpZXIiOjIsImRlZmF1bHRGcmFtZSI6ImdvbGRfaW1wZXJpYWwiLCJhbGxvd2VkTW9kdWxlcyI6WyJtYW5nYSIsImFuaW1lIiwiY2luZSIsImtkcmFtYSIsImxpYnJlcmlhIiwibXVzaWNhIiwid2FsbHBhcGVycyIsImNvbXVuaWRhZCIsImJpYmxpb3RlY2EiLCJkZXNjYXJnYWRvciIsImFpX3N0dWRpbyIsImFkdWx0byJdLCJhZHVsdEFjY2VzcyI6dHJ1ZSwiYXBwQ3VzdG9taXphdGlvbiI6dHJ1ZSwicHJvZmlsZUN1c3RvbWl6YXRpb24iOiJmdWxsIiwic2VydmVyVGllciI6InZpcCIsIm1heEF1ZGlvQm9vc3QiOjQwMCwiYWxsb3dBdWRpb0VxUHJlc2V0cyI6dHJ1ZSwiYWxsb3dTYWxhVGhlYXRlciI6dHJ1ZSwiZG93bmxvYWRMaW1pdHMiOnsibWFuZ2EiOm51bGwsImFuaW1lIjpudWxsLCJjaW5lIjpudWxsfSwiaXNzdWVyIjoiZWxwYXB1YWRtaW4iLCJub25jZSI6IjE2ZjkwNjI2YmEwMSJ9.G_KsGeZVm6wKkn1mf62aRPYwDGMeiM_SXAiBmzqwCMag2baApwAIAGjZpVjKqrKvj6Zvd8CzVXlejlbBL1RXAA"
-  ],
-  "deletedFromListMachineIds": [
-    "MG-4702-6A17-3D95",
-    "MG-D162-6AA1-6148",
-    "MG-69F7-A8EB-D9E8",
-    "MG-E33F-0D61-BC8A",
-    "MG-048E-534C-16CD",
-    "MG-EAEC-185F-C07C",
-    "MG-1DE7-6ED0-8128",
-    "MG-263F-CF46-1171",
-    "MG-C53C-BBE2-1F83"
-  ],
-  "entries": [
-    {
-      "id": "auto-MG-C53C-BBE2-1F83",
-      "machineId": "MG-C53C-BBE2-1F83",
-      "friend": "Usuario Activo",
-      "revokedAt": 1797358628,
-      "reason": "Licencia eliminada y bloqueada por Propietario"
-    },
-    {
-      "id": "auto-MG-263F-CF46-1171",
-      "machineId": "MG-263F-CF46-1171",
-      "friend": "Usuario Activo",
-      "revokedAt": 1797358621,
-      "reason": "Licencia eliminada y bloqueada por Propietario"
-    },
-    {
-      "id": "auto-MG-1DE7-6ED0-8128",
-      "machineId": "MG-1DE7-6ED0-8128",
-      "friend": "endy",
-      "revokedAt": 1797303321,
-      "reason": "Licencia eliminada y bloqueada por Propietario"
-    },
-    {
-      "id": "16f90626ba01",
-      "machineId": "MG-EAEC-185F-C07C",
-      "friend": "Propietario (Tu PC)",
-      "revokedAt": 1796134210,
-      "reason": "Licencia eliminada y bloqueada por Propietario"
-    },
-    {
-      "id": "d373e929b413",
-      "machineId": "MG-048E-534C-16CD",
-      "friend": "mi pc de oficina",
-      "revokedAt": 1795624595,
-      "reason": "Licencia eliminada y bloqueada por Propietario"
-    },
-    {
-      "id": "3a6303a1a362",
-      "machineId": "MG-E33F-0D61-BC8A",
-      "friend": "mi puchungita",
-      "revokedAt": 1795297437,
-      "reason": "Revocado por Propietario"
-    },
-    {
-      "id": "b93464ae3ab4",
-      "machineId": "MG-69F7-A8EB-D9E8",
-      "friend": "mer",
-      "revokedAt": 1795297437,
-      "reason": "Revocado por Propietario"
-    },
-    {
-      "id": "67835eed3d70",
-      "machineId": "MG-D162-6AA1-6148",
-      "friend": "El lete",
-      "revokedAt": 1795296248,
-      "reason": "Revocado por Propietario"
-    },
-    {
-      "id": "e98eaf48c5ea",
-      "machineId": "MG-4702-6A17-3D95",
-      "friend": "margot-kun",
-      "revokedAt": 1795296244,
-      "reason": "Revocado por Propietario"
-    }
-  ],
+  "updatedAt": 1797359703,
+  "revokedMachineIds": [],
+  "revokedNonces": [],
+  "revokedTokens": [],
+  "deletedFromListMachineIds": [],
+  "entries": [],
   "_sig": {
     "alg": "ed25519",
     "v": 1,
     "kid": "39582c6daca4a295",
     "kind": "crl_sync",
-    "ts": 1797358628437,
-    "nonce": "92491997c5a7dade",
-    "sig": "GyrZQKEJAlsSeiOQtKH_UdpQhyMpwVWUAL4mNS9tDvAgImpJwKWoeAJU_ZFohmlOUIc5LQR7gfO6XuoM30JFBA"
+    "ts": 1797359703965,
+    "nonce": "a52d4c46f7332424",
+    "sig": "W0Rjzd6ueFAqkSUHJ26U01B-ZOOw4Amp4CAX_OVSBFdo6ySNynXx_LzRzqIBJxXC5zkBdt1JDgrxHpuJ1Oh0CQ"
   }
 }
