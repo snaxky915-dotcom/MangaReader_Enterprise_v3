@@ -10,8 +10,8 @@
     "v": 1,
     "kid": "39582c6daca4a295",
     "kind": "crl_sync",
-    "ts": 1797359707553,
-    "nonce": "e7150f8a43a5919e",
-    "sig": "baEHAa7G00IoYqnGamTyISjXZnZy1bgSW60od7tnzvBAHO7ZFTcEdiMJ3yG5sOpuRR5Wzfc64hiBCRaWGL_TCg"
+    "ts": 1797359825550,
+    "nonce": "2213944d46b4d6b5",
+    "sig": "A2Dp_SpJBt9T9Tpmnsh7IDymvZSA7GRjC9IPj44pdH01NSGeRtSOO9y5GHPeV_DkqKkbrQ9nRLcj1Ergm4dIDw"
   }
 }
