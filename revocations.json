@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797429930,
+  "updatedAt": 1797512912,
   "revokedMachineIds": [
     "MG-048E-534C-16CD",
     "MG-69F7-A8EB-D9E8",
@@ -48,8 +48,8 @@
     "v": 1,
     "kid": "39582c6daca4a295",
     "kind": "crl_sync",
-    "ts": 1797429930524,
-    "nonce": "135bdd8368fe4a36",
-    "sig": "h6lJh18Ld8erReX7sPydDKSk75J5S1cgukAgOw_y4yG9YaXhLF8RBIYnZCUWzm12Aug2MmW3AdtMlkPSqvUgDw"
+    "ts": 1797703396820,
+    "nonce": "762dda5d645e1f6a",
+    "sig": "s_kMRTk8-FWY_Hr_XWnEpg-4hSyALEDY1aEV3Rk4QMVa_hySYzNrWoSMAxoE4DRRT9mmrV-4FClT1IOYk7t5AA"
   }
 }
