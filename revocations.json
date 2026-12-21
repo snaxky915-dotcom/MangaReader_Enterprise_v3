@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797816195,
+  "updatedAt": 1797816200,
   "revokedMachineIds": [
     "MG-048E-534C-16CD",
     "MG-69F7-A8EB-D9E8",
@@ -19,7 +19,8 @@
     "MG-048E-534C-16CD",
     "MG-69F7-A8EB-D9E8",
     "MG-E33F-0D61-BC8A",
-    "MG-DE42-A0F6-71C3"
+    "MG-DE42-A0F6-71C3",
+    "MG-79A5-F8DB-881F"
   ],
   "entries": [
     {
@@ -49,8 +50,8 @@
     "v": 1,
     "kid": "39582c6daca4a295",
     "kind": "crl_sync",
-    "ts": 1797816195982,
-    "nonce": "35ebe99dfd062b86",
-    "sig": "p4imuVAVVN8yeILSu-Cf80Hwosv0Eh4VA3Rmzr5M66SU_4WxB4wlbaaf9bVfdeIaG0tBgblyRvtegbu4sNBFDg"
+    "ts": 1797816200095,
+    "nonce": "50f53efa1ea7af25",
+    "sig": "1IbGh1ktVac1Y_hJD18fZDBH2YkKDOzLrhhwRbwelmjX8019G51cBXuvTzNw-3G29JK8Id31k9dKcAo6zZCkDA"
   }
 }
