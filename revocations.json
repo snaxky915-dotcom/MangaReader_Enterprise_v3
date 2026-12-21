@@ -10,48 +10,16 @@
     "b93464ae3ab4",
     "3a6303a1a362"
   ],
-  "revokedTokens": [
-    "MG-ACT-eyJtaWQiOiJNRy0wNDhFLTUzNEMtMTZDRCIsImZyaWVuZCI6InBjIGRlIGxhIG9maWNpbmEiLCJpc3N1ZWRBdCI6MTc5NDQyNDAxNCwiZXhwaXJlc0F0IjpudWxsLCJ0aWVyIjoiVklQX0xJRkVUSU1FIiwiaXNzdWVyIjoiZWxwYXB1YWRtaW4iLCJub25jZSI6IjFjOWEzZGYyYjNhMiJ9.ciTEzG6jUICHNgzqPN2PaB2vq0ehzNBFpwRkc7RzCzY",
-    "MG-ACT-eyJtaWQiOiJNRy02OUY3LUE4RUItRDlFOCIsImZyaWVuZCI6Im1lciIsImlzc3VlZEF0IjoxNzk0MzU0MDgzLCJleHBpcmVzQXQiOm51bGwsInRpZXIiOiJWSVBfTElGRVRJTUUiLCJpc3N1ZXIiOiJlbHBhcHVhZG1pbiIsIm5vbmNlIjoiYjkzNDY0YWUzYWI0In0.lHsgx6w_QYBPUnJ9NKcjfan3qFxqG8PWO2E6Ui5w08E",
-    "MG-ACT-eyJtaWQiOiJNRy1FMzNGLTBENjEtQkM4QSIsImZyaWVuZCI6Im1pIHB1Y2h1bmdpdGEiLCJpc3N1ZWRBdCI6MTc5NDI4Njc3OCwiZXhwaXJlc0F0IjpudWxsLCJ0aWVyIjoiVklQX0xJRkVUSU1FIiwiaXNzdWVyIjoiZWxwYXB1YWRtaW4iLCJub25jZSI6IjNhNjMwM2ExYTM2MiJ9.KCFnI_20c4WeagH5d_9H_8vXrM3YLQY6GxVznVGnqwM"
-  ],
-  "deletedFromListMachineIds": [
-    "MG-048E-534C-16CD",
-    "MG-69F7-A8EB-D9E8",
-    "MG-E33F-0D61-BC8A",
-    "MG-DE42-A0F6-71C3",
-    "MG-79A5-F8DB-881F"
-  ],
-  "entries": [
-    {
-      "id": "3a6303a1a362",
-      "machineId": "MG-E33F-0D61-BC8A",
-      "friend": "mi puchungita",
-      "revokedAt": 1797381856,
-      "reason": "Revocado por Propietario"
-    },
-    {
-      "id": "b93464ae3ab4",
-      "machineId": "MG-69F7-A8EB-D9E8",
-      "friend": "mer",
-      "revokedAt": 1797381856,
-      "reason": "Revocado por Propietario"
-    },
-    {
-      "id": "1c9a3df2b3a2",
-      "machineId": "MG-048E-534C-16CD",
-      "friend": "pc de la oficina",
-      "revokedAt": 1797381856,
-      "reason": "Revocado por Propietario"
-    }
-  ],
+  "revokedTokens": [],
+  "deletedFromListMachineIds": [],
+  "entries": [],
   "_sig": {
     "alg": "ed25519",
     "v": 1,
     "kid": "39582c6daca4a295",
     "kind": "crl_sync",
-    "ts": 1797816200095,
-    "nonce": "50f53efa1ea7af25",
-    "sig": "1IbGh1ktVac1Y_hJD18fZDBH2YkKDOzLrhhwRbwelmjX8019G51cBXuvTzNw-3G29JK8Id31k9dKcAo6zZCkDA"
+    "ts": 1797816614941,
+    "nonce": "d77420ab35935f0d",
+    "sig": "sMP62LJyjmT1GByNhgpXzE_taF1EkSkQ6hTjX28STS4WNFDykZuVcpv_9hi1hICfZJvGzDXR7vx5mj6_jti2BA"
   }
 }
